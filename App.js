@@ -554,7 +554,7 @@ export default function App() {
             <View style={s.page}>
               <View style={s.qrRotated}>
                 <Image
-                  source={require('./assets/qr-hq.png')}
+                  source={require('./assets/qr-hq.jpg')}
                   style={s.qrImage}
                   resizeMode="contain"
                 />

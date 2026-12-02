@@ -1,24 +1,31 @@
 {
   "expo": {
-    "name": "aa",
+    "name": "absher",
     "slug": "snack-14a6a303-a5c9-46f0-b882-0688e24156e9",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/logo.png",
     "userInterfaceStyle": "light",
     "ios": {
       "supportsTablet": true
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
+        "backgroundColor": "#006838",
+        "foregroundImage": "./assets/logo.png"
+      },
+      "package": "com.hany77.snack14a6a303a5c946f0b8820688e24156e9"
     },
     "web": {
-      "favicon": "./assets/favicon.png"
-    }
+      "favicon": "./assets/logo.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "ef79a060-2e7d-416e-864c-c6c9b76efb6a"
+      }
+    },
+    "plugins": [
+      "expo-font"
+    ]
   }
 }
